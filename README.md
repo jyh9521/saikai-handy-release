@@ -8,7 +8,7 @@
 | `version.txt` | 最新版の versionCode（数字 1 行） |
 | `archive/` | 過去の APK（`saikai-handy-v<versionName>-build<versionCode>.apk`） |
 
-現在の最新版：**v1.5.1.16**（build 47）
+現在の最新版：**v1.5.1.16**（build 48）
 
 ## 更新ルール
 
